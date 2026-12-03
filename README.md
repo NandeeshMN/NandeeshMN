@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E7490,100:06B6D4&height=190&section=header&text=Nandeesh%20MN&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=MCA%20Graduate%20%7C%20Full%20Stack%20Developer&descSize=16&descAlignY=58&animation=twinkling" alt="Nandeesh MN animated header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E7490,100:06B6D4&height=190&section=header&text=Nandeesh%20MN&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=MCA%20Graduate%20%7C%20Software%20Developer&descSize=16&descAlignY=58&animation=twinkling" alt="Nandeesh MN animated header"/>
 
 <a href="https://readme-typing-svg.demolab.com/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=Software+Developer;ReactJS+%7C+NodeJS+%7C+ExpressJS;Building+Practical+Software+Solutions" alt="Typing animation"/>
